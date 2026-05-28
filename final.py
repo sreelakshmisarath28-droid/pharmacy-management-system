@@ -2,7 +2,7 @@ from tkinter import *
 from tkinter import ttk, messagebox
 from PIL import Image, ImageTk
 import sqlite3
-import random
+import random  #reference number
 import os
 
 # Base directory (works on any computer)
@@ -11,7 +11,7 @@ DB_PATH = os.path.join(BASE_DIR, 'pharmacydatabasemanagement.db')
 IMAGE_DIR = os.path.join(BASE_DIR, 'image')
 
 
-def img_path(filename):
+def img_path(filename):   #helper function
     return os.path.join(IMAGE_DIR, filename)
 
 
